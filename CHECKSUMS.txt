@@ -1,0 +1,6 @@
+846567ce3447e64ccbb00b02a808c9bb49b522fb43b90977e618f8c0bb3a42f0  01_LEGO Bionicle (Europe) (En,Fr,De,Es,It,Nl,Sv,Da).zip
+002d99ed2c837a6c9ac8f68099839c5cb93db5bb850fc26765b6f579f191616f  02_LEGO Bionicle (USA) (En,Fr).zip
+468e388cf1391ea2fd8f0ff130a80fa92e303d4a1e75073a8f331c93a6dfd2a0  03_docs/NOTES.md
+40f318ce7aa3889ad27d2f0a6bf42c072443f5b7ddcb4208894829df155ef329  04_configs/README.md
+ee42573d838a5e01fff57e02586bfc2abfc8f65fcf21e430337633e6a3c1e449  04_configs/mgba-config.ini
+8821bdcfc51d9fd4e803f6f9a8a7f8e75301324debc8578300fe81770d600af4  05_guides/bionicle-quest-for-the-toa.md
